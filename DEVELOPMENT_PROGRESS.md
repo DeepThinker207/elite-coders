@@ -46,16 +46,22 @@ This tracker records the incremental transformation of Elite Coders into a decou
 - Committed documentation milestone as `176b96115dc53b88666677d293f131e2483dff9e`
 - Pushed `feature/decoupled-modular-monolith` to `origin`
 - Verified remote branch with `git ls-remote --heads origin feature/decoupled-modular-monolith`
+- Recorded the verification commit as `b7cf5cbf04d02d40838bcaad6d4c9d1a891ca8af`
+
+### Phase 1 — Common response DTOs
+
+- Added `ApiResponse<T>` with immutable success/failure factories and defensive error-map copies
+- Added `ErrorResponse` with timestamp, HTTP error status, message, path and field errors
+- Added unit tests for success payloads, custom messages, copied field errors, error metadata and invalid status rejection
 
 ## Current Task
 
-- Add common API response and error response DTOs as the first Phase 1 backend foundation task
+- Commit and push the common response DTO milestone
 
 ## Pending Tasks
 
 ### Phase 1 — Backend foundation
 
-- Add common API response and error response DTOs
 - Normalize exception handling without changing existing behavior
 - Refactor one existing backend module at a time into the proposed modular package structure
 - Add unit tests for the first extracted service behavior
@@ -109,6 +115,8 @@ This tracker records the incremental transformation of Elite Coders into a decou
 |---|---|---|
 | Baseline test suite | `./mvnw test` | PASS — 22 tests, 0 failures, 0 errors, 0 skipped |
 | Baseline package build | `./mvnw -DskipTests package` | PASS — Spring Boot jar produced |
+| Common response DTO tests | `./mvnw test` | PASS — 27 tests, 0 failures, 0 errors, 0 skipped |
+| Common response DTO package build | `./mvnw -DskipTests package` | PASS — Spring Boot jar produced |
 | Frontend tests | Not applicable yet | No frontend exists |
 
 ## Commit and Push Status
@@ -117,6 +125,8 @@ This tracker records the incremental transformation of Elite Coders into a decou
 |---|---|---|---|
 | Baseline verification commit | `4e8a88f` | Pushed to `origin/main` | `git ls-remote --heads origin` showed `refs/heads/main` at `4e8a88f...` |
 | Phase 0 documentation milestone | `176b96115dc53b88666677d293f131e2483dff9e` | Pushed to `origin/feature/decoupled-modular-monolith` | `git ls-remote --heads origin feature/decoupled-modular-monolith` showed `176b961...` |
+| Phase 0 tracker verification | `b7cf5cbf04d02d40838bcaad6d4c9d1a891ca8af` | Pushed to `origin/feature/decoupled-modular-monolith` | `git ls-remote --heads origin feature/decoupled-modular-monolith` showed `b7cf5cb...` |
+| Common response DTOs | To be recorded after commit | To be verified after push | Local tests and build passed |
 
 ## Known Blockers
 
