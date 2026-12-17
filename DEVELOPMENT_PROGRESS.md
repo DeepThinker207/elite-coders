@@ -41,10 +41,15 @@ This tracker records the incremental transformation of Elite Coders into a decou
 - Added this tracker and baseline changelog
 - Added a concise README for repository onboarding
 
+### Phase 0 — Push verification
+
+- Committed documentation milestone as `176b96115dc53b88666677d293f131e2483dff9e`
+- Pushed `feature/decoupled-modular-monolith` to `origin`
+- Verified remote branch with `git ls-remote --heads origin feature/decoupled-modular-monolith`
+
 ## Current Task
 
-- Commit and push the Phase 0 documentation milestone on `feature/decoupled-modular-monolith`
-- Verify the remote branch was created successfully
+- Add common API response and error response DTOs as the first Phase 1 backend foundation task
 
 ## Pending Tasks
 
@@ -111,11 +116,11 @@ This tracker records the incremental transformation of Elite Coders into a decou
 | Milestone | Commit hash | Push status | Verification |
 |---|---|---|---|
 | Baseline verification commit | `4e8a88f` | Pushed to `origin/main` | `git ls-remote --heads origin` showed `refs/heads/main` at `4e8a88f...` |
-| Phase 0 documentation milestone | To be recorded after commit | To be verified after push | Remote branch not yet created |
+| Phase 0 documentation milestone | `176b96115dc53b88666677d293f131e2483dff9e` | Pushed to `origin/feature/decoupled-modular-monolith` | `git ls-remote --heads origin feature/decoupled-modular-monolith` showed `176b961...` |
 
 ## Known Blockers
 
 - Extensive pre-existing local changes are preserved and intentionally not included in the documentation milestone.
-- GitHub push credentials must remain functional; if push authentication fails, development stops until resolved.
+- No active GitHub push blocker; credentials worked for the Phase 0 branch push.
 - Redis, React frontend, community modules and complete Docker deployment are not implemented yet.
 - AI provider integration is only partially implemented and must not be claimed as production-ready until actually tested.
